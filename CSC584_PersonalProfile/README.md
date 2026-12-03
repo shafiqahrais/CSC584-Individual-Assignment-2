@@ -80,7 +80,14 @@ The `database.sql` file contains the SQL statement to create the PROFILE table.
 
 ## Screenshots
 
-Screenshots of the application are included in the screenshots folder.
+### View All Profiles
+![View All Profiles](screenshots/3_view_all_profiles.png)
+
+### Search Profile
+![Search Profile](screenshots/4_search_profile.png)
+
+### Search Results
+![Search Results](screenshots/5_search_results.png)
 
 ## Additional Information
 
