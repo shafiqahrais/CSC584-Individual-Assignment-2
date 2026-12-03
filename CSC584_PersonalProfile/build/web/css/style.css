@@ -1,0 +1,271 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 18px;
+    min-height: 100vh;
+    background: #f7f1e8;
+    color: #3f3030;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 720px;
+    margin: 25px auto;
+    padding: 42px 45px;
+    background: #fffdf9;
+    border: 1px solid #eadfd4;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(83, 35, 43, 0.09);
+}
+
+/* Headings */
+h1 {
+    width: 100%;
+    margin: 0 0 14px;
+    color: #783b46;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.3;
+}
+
+h2 {
+    margin: 28px 0 18px;
+    color: #783b46;
+    font-size: 23px;
+    text-align: center;
+}
+
+.subtitle {
+    margin: 0 0 30px;
+    color: #82716c;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Form */
+form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #493638;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dfd1c9;
+    border-radius: 7px;
+    background: #fff;
+    color: #3f3030;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input {
+    height: 46px;
+}
+
+textarea {
+    min-height: 115px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #945965;
+    box-shadow: 0 0 0 3px rgba(120, 59, 70, 0.10);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aa9b94;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #783b46;
+    color: #fffaf5;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #63303a;
+    transform: translateY(-1px);
+}
+
+/* Profile Page */
+.profile-container h1 {
+    margin-bottom: 28px;
+}
+
+.profile-container h2 {
+    margin: 25px 0 17px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eadbd4;
+    color: #783b46;
+    font-size: 22px;
+    text-align: left;
+}
+
+.profile-item {
+    margin: 0 0 20px;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.profile-item strong {
+    color: #493638;
+}
+
+.about-text {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    margin: 22px 0;
+    border-collapse: collapse;
+    background: #fffdf9;
+    font-size: 14px;
+}
+
+th {
+    padding: 14px 12px;
+    background: #783b46;
+    color: #fffaf5;
+    text-align: left;
+    font-weight: bold;
+}
+
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #eadfd4;
+    color: #493638;
+    overflow-wrap: anywhere;
+}
+
+tr:nth-child(even) {
+    background: #f9f3ed;
+}
+
+tr:hover {
+    background: #f1e6dc;
+}
+
+/* Links */
+a {
+    color: #783b46;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #542832;
+    text-decoration: underline;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #783b46;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #542832;
+    text-decoration: underline;
+}
+
+/* Divider */
+hr {
+    max-width: 720px;
+    margin: 35px auto;
+    border: none;
+    border-top: 1px solid #dfcfc5;
+}
+
+/* Search Section */
+.search-container {
+    width: 100%;
+    max-width: 720px;
+    margin: 25px auto;
+    padding: 32px 40px;
+    background: #fffdf9;
+    border: 1px solid #eadfd4;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(83, 35, 43, 0.07);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .container,
+    .search-container {
+        margin: 10px auto;
+        padding: 28px 22px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 9px 7px;
+    }
+
+    .profile-item,
+    .about-text {
+        font-size: 15px;
+    }
+}
