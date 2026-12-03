@@ -80,7 +80,7 @@ The `database.sql` file contains the SQL statement to create the PROFILE table.
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+Screenshots of the application are included in the screenshots folder.
 
 ## Additional Information
 
