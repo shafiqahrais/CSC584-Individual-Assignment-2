@@ -80,14 +80,23 @@ The `database.sql` file contains the SQL statement to create the PROFILE table.
 
 ## Screenshots
 
-### View All Profiles
-![View All Profiles](screenshots/3_view_all_profiles.png)
+### Personal Profile
+![Personal Profile](screenshots/my%20personal%20profile.png)
+
+### Personal Background
+![Personal Background](screenshots/personal%20background.png)
+
+### Profile
+![Profile](screenshots/profile.png)
 
 ### Search Profile
-![Search Profile](screenshots/4_search_profile.png)
+![Search Profile](screenshots/search%20profile.png)
 
-### Search Results
-![Search Results](screenshots/5_search_results.png)
+### Search Profile Result
+![Search Profile Result](screenshots/search%20profile%20result.png)
+
+### View All Profiles
+![View All Profiles](screenshots/view%20all%20profile.png)
 
 ## Additional Information
 
